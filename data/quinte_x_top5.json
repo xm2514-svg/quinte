@@ -12,7 +12,12 @@
     "allocation_eur": 98000,
     "distance_m": 3600,
     "corde": null,
-    "terrain": "-",
+    "terrain": {
+      "valeurMesure": "4,8",
+      "heureMesure": "2026-11-29T09:00",
+      "intitule": "Lourd",
+      "commentaire": ""
+    },
     "meteo": null
   },
   "fiabilite_globale": 1.0,
@@ -27,76 +32,36 @@
   },
   "top5": [
     {
-      "numero": 6,
-      "nom": "Aulko",
+      "numero": 5,
+      "nom": "Mon Petit Prince",
       "artifice": null,
       "sexe": "HONGRES",
-      "age": 8,
+      "age": 5,
       "poids": null,
-      "jockey": "M.Bars Hugonot",
-      "musique": "1s1s2h2h0h5h0h(25)9h1h",
+      "jockey": "T.Chevillard",
+      "musique": "1h3h2s3s3h2h2h(25)5h5h",
       "vh": null,
-      "gains_eur": 182585,
-      "entraineur": "G.Juillet",
-      "cote_pmu": 11.0,
+      "gains_eur": 139465,
+      "entraineur": "Gab.Leenders (S)",
+      "cote_pmu": 5.8,
       "non_partant": false,
-      "musique_raw": "1s1s2h2h0h5h0h(25)9h1h",
+      "musique_raw": "1h3h2s3s3h2h2h(25)5h5h",
       "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 3,
+      "nb_victoires_recentes": 1,
       "nb_places_recentes": 7,
       "derniere_position": 1,
-      "position_moyenne": 2.33,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
+      "position_moyenne": 2.89,
       "sous_scores": {
-        "cote": 0.0763,
-        "gains": 0.3914,
+        "cote": 0.1462,
+        "gains": 0.299,
         "couple_je": 0.5,
         "hippodrome": 0.5,
         "pref_terrain": 0.7778,
         "pref_distance": 0.7778,
         "recuperation": 0.5
       },
-      "score": 30.81,
-      "enrichi": true,
+      "score": 34.38,
+      "enrichi": false,
       "rang_predit": 2
     },
     {
@@ -111,7 +76,7 @@
       "vh": null,
       "gains_eur": 217235,
       "entraineur": "R.Schmidlin",
-      "cote_pmu": 34.0,
+      "cote_pmu": 17.0,
       "non_partant": false,
       "musique_raw": "4h3h9h0h0h4h6h3h1h3h",
       "nb_courses_recentes": 10,
@@ -119,48 +84,8 @@
       "nb_places_recentes": 6,
       "derniere_position": 4,
       "position_moyenne": 3.3,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0247,
+        "cote": 0.0499,
         "gains": 0.4657,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -168,8 +93,8 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 25.35,
-      "enrichi": true,
+      "score": 26.74,
+      "enrichi": false,
       "rang_predit": 5
     },
     {
@@ -184,7 +109,7 @@
       "vh": null,
       "gains_eur": 466495,
       "entraineur": "Rob.Collet (S)",
-      "cote_pmu": 20.0,
+      "cote_pmu": 13.0,
       "non_partant": false,
       "musique_raw": "1h8h7s5s0h0h0h7h7h9h",
       "nb_courses_recentes": 10,
@@ -192,48 +117,8 @@
       "nb_places_recentes": 4,
       "derniere_position": 1,
       "position_moyenne": 4.4,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0419,
+        "cote": 0.0652,
         "gains": 1.0,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -241,40 +126,40 @@
         "pref_distance": 0.4,
         "recuperation": 0.5
       },
-      "score": 24.71,
-      "enrichi": true,
+      "score": 25.99,
+      "enrichi": false,
       "rang_predit": 6
     },
     {
-      "numero": 7,
-      "nom": "Liprika D'Anjou",
+      "numero": 6,
+      "nom": "Aulko",
       "artifice": null,
       "sexe": "HONGRES",
-      "age": 5,
+      "age": 8,
       "poids": null,
-      "jockey": "F.Giles",
-      "musique": "2h1s1h0h2h7h5s(25)5sAs",
+      "jockey": "M.Bars Hugonot",
+      "musique": "1s1s2h2h0h5h0h(25)9h1h",
       "vh": null,
-      "gains_eur": 184035,
-      "entraineur": "H.Merienne (S)",
-      "cote_pmu": 7.2,
+      "gains_eur": 182585,
+      "entraineur": "G.Juillet",
+      "cote_pmu": 16.0,
       "non_partant": false,
-      "musique_raw": "2h1s1h0h2h7h5s(25)5sAs",
+      "musique_raw": "1s1s2h2h0h5h0h(25)9h1h",
       "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 2,
-      "nb_places_recentes": 5,
-      "derniere_position": 2,
-      "position_moyenne": 2.88,
+      "nb_victoires_recentes": 3,
+      "nb_places_recentes": 7,
+      "derniere_position": 1,
+      "position_moyenne": 2.33,
       "sous_scores": {
-        "cote": 0.1165,
-        "gains": 0.3945,
+        "cote": 0.053,
+        "gains": 0.3914,
         "couple_je": 0.5,
         "hippodrome": 0.5,
-        "pref_terrain": 0.5556,
-        "pref_distance": 0.5556,
+        "pref_terrain": 0.7778,
+        "pref_distance": 0.7778,
         "recuperation": 0.5
       },
-      "score": 29.48,
+      "score": 29.53,
       "enrichi": false,
       "rang_predit": 3
     },
@@ -290,7 +175,7 @@
       "vh": null,
       "gains_eur": 219790,
       "entraineur": "D.Mele (S)",
-      "cote_pmu": 12.0,
+      "cote_pmu": 8.0,
       "non_partant": false,
       "musique_raw": "1h9s3h7s1h(25)1s5hAs",
       "nb_courses_recentes": 8,
@@ -299,7 +184,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.86,
       "sous_scores": {
-        "cote": 0.0699,
+        "cote": 0.106,
         "gains": 0.4712,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -307,86 +192,79 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 26.26,
+      "score": 28.24,
       "enrichi": false,
       "rang_predit": 4
     },
     {
-      "numero": 5,
-      "nom": "Mon Petit Prince",
+      "numero": 7,
+      "nom": "Liprika D'Anjou",
       "artifice": null,
       "sexe": "HONGRES",
       "age": 5,
       "poids": null,
-      "jockey": "T.Chevillard",
-      "musique": "1h3h2s3s3h2h2h(25)5h5h",
+      "jockey": "F.Giles",
+      "musique": "2h1s1h0h2h7h5s(25)5sAs",
       "vh": null,
-      "gains_eur": 139465,
-      "entraineur": "Gab.Leenders (S)",
-      "cote_pmu": 3.4,
+      "gains_eur": 184035,
+      "entraineur": "H.Merienne (S)",
+      "cote_pmu": 3.5,
       "non_partant": false,
-      "musique_raw": "1h3h2s3s3h2h2h(25)5h5h",
+      "musique_raw": "2h1s1h0h2h7h5s(25)5sAs",
       "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 1,
-      "nb_places_recentes": 7,
-      "derniere_position": 1,
-      "position_moyenne": 2.89,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
+      "nb_victoires_recentes": 2,
+      "nb_places_recentes": 5,
+      "derniere_position": 2,
+      "position_moyenne": 2.88,
       "sous_scores": {
-        "cote": 0.2468,
-        "gains": 0.299,
+        "cote": 0.2423,
+        "gains": 0.3945,
         "couple_je": 0.5,
         "hippodrome": 0.5,
-        "pref_terrain": 0.7778,
-        "pref_distance": 0.7778,
+        "pref_terrain": 0.5556,
+        "pref_distance": 0.5556,
         "recuperation": 0.5
       },
-      "score": 39.91,
-      "enrichi": true,
+      "score": 36.4,
+      "enrichi": false,
       "rang_predit": 1
     }
   ],
   "tous_chevaux": [
     {
+      "numero": 7,
+      "nom": "Liprika D'Anjou",
+      "artifice": null,
+      "sexe": "HONGRES",
+      "age": 5,
+      "poids": null,
+      "jockey": "F.Giles",
+      "musique": "2h1s1h0h2h7h5s(25)5sAs",
+      "vh": null,
+      "gains_eur": 184035,
+      "entraineur": "H.Merienne (S)",
+      "cote_pmu": 3.5,
+      "non_partant": false,
+      "musique_raw": "2h1s1h0h2h7h5s(25)5sAs",
+      "nb_courses_recentes": 9,
+      "nb_victoires_recentes": 2,
+      "nb_places_recentes": 5,
+      "derniere_position": 2,
+      "position_moyenne": 2.88,
+      "sous_scores": {
+        "cote": 0.2423,
+        "gains": 0.3945,
+        "couple_je": 0.5,
+        "hippodrome": 0.5,
+        "pref_terrain": 0.5556,
+        "pref_distance": 0.5556,
+        "recuperation": 0.5
+      },
+      "score": 36.4,
+      "enrichi": false,
+      "rang_predit": 1
+    },
+    {
       "numero": 5,
       "nom": "Mon Petit Prince",
       "artifice": null,
@@ -398,7 +276,7 @@
       "vh": null,
       "gains_eur": 139465,
       "entraineur": "Gab.Leenders (S)",
-      "cote_pmu": 3.4,
+      "cote_pmu": 5.8,
       "non_partant": false,
       "musique_raw": "1h3h2s3s3h2h2h(25)5h5h",
       "nb_courses_recentes": 9,
@@ -406,48 +284,8 @@
       "nb_places_recentes": 7,
       "derniere_position": 1,
       "position_moyenne": 2.89,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.2468,
+        "cote": 0.1462,
         "gains": 0.299,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -455,9 +293,9 @@
         "pref_distance": 0.7778,
         "recuperation": 0.5
       },
-      "score": 39.91,
-      "enrichi": true,
-      "rang_predit": 1
+      "score": 34.38,
+      "enrichi": false,
+      "rang_predit": 2
     },
     {
       "numero": 6,
@@ -471,7 +309,7 @@
       "vh": null,
       "gains_eur": 182585,
       "entraineur": "G.Juillet",
-      "cote_pmu": 11.0,
+      "cote_pmu": 16.0,
       "non_partant": false,
       "musique_raw": "1s1s2h2h0h5h0h(25)9h1h",
       "nb_courses_recentes": 9,
@@ -479,48 +317,8 @@
       "nb_places_recentes": 7,
       "derniere_position": 1,
       "position_moyenne": 2.33,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0763,
+        "cote": 0.053,
         "gains": 0.3914,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -528,40 +326,7 @@
         "pref_distance": 0.7778,
         "recuperation": 0.5
       },
-      "score": 30.81,
-      "enrichi": true,
-      "rang_predit": 2
-    },
-    {
-      "numero": 7,
-      "nom": "Liprika D'Anjou",
-      "artifice": null,
-      "sexe": "HONGRES",
-      "age": 5,
-      "poids": null,
-      "jockey": "F.Giles",
-      "musique": "2h1s1h0h2h7h5s(25)5sAs",
-      "vh": null,
-      "gains_eur": 184035,
-      "entraineur": "H.Merienne (S)",
-      "cote_pmu": 7.2,
-      "non_partant": false,
-      "musique_raw": "2h1s1h0h2h7h5s(25)5sAs",
-      "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 2,
-      "nb_places_recentes": 5,
-      "derniere_position": 2,
-      "position_moyenne": 2.88,
-      "sous_scores": {
-        "cote": 0.1165,
-        "gains": 0.3945,
-        "couple_je": 0.5,
-        "hippodrome": 0.5,
-        "pref_terrain": 0.5556,
-        "pref_distance": 0.5556,
-        "recuperation": 0.5
-      },
-      "score": 29.48,
+      "score": 29.53,
       "enrichi": false,
       "rang_predit": 3
     },
@@ -577,7 +342,7 @@
       "vh": null,
       "gains_eur": 219790,
       "entraineur": "D.Mele (S)",
-      "cote_pmu": 12.0,
+      "cote_pmu": 8.0,
       "non_partant": false,
       "musique_raw": "1h9s3h7s1h(25)1s5hAs",
       "nb_courses_recentes": 8,
@@ -586,7 +351,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.86,
       "sous_scores": {
-        "cote": 0.0699,
+        "cote": 0.106,
         "gains": 0.4712,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -594,7 +359,7 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 26.26,
+      "score": 28.24,
       "enrichi": false,
       "rang_predit": 4
     },
@@ -610,7 +375,7 @@
       "vh": null,
       "gains_eur": 217235,
       "entraineur": "R.Schmidlin",
-      "cote_pmu": 34.0,
+      "cote_pmu": 17.0,
       "non_partant": false,
       "musique_raw": "4h3h9h0h0h4h6h3h1h3h",
       "nb_courses_recentes": 10,
@@ -618,48 +383,8 @@
       "nb_places_recentes": 6,
       "derniere_position": 4,
       "position_moyenne": 3.3,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0247,
+        "cote": 0.0499,
         "gains": 0.4657,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -667,8 +392,8 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 25.35,
-      "enrichi": true,
+      "score": 26.74,
+      "enrichi": false,
       "rang_predit": 5
     },
     {
@@ -683,7 +408,7 @@
       "vh": null,
       "gains_eur": 466495,
       "entraineur": "Rob.Collet (S)",
-      "cote_pmu": 20.0,
+      "cote_pmu": 13.0,
       "non_partant": false,
       "musique_raw": "1h8h7s5s0h0h0h7h7h9h",
       "nb_courses_recentes": 10,
@@ -691,48 +416,8 @@
       "nb_places_recentes": 4,
       "derniere_position": 1,
       "position_moyenne": 4.4,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0419,
+        "cote": 0.0652,
         "gains": 1.0,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -740,82 +425,9 @@
         "pref_distance": 0.4,
         "recuperation": 0.5
       },
-      "score": 24.71,
-      "enrichi": true,
+      "score": 25.99,
+      "enrichi": false,
       "rang_predit": 6
-    },
-    {
-      "numero": 13,
-      "nom": "Dinozaure",
-      "artifice": null,
-      "sexe": "HONGRES",
-      "age": 9,
-      "poids": null,
-      "jockey": "Tho .Journiac",
-      "musique": "0hAh2hAh1h(25)AhAh3h4h",
-      "vh": null,
-      "gains_eur": 192730,
-      "entraineur": "M.Rolland (S)",
-      "cote_pmu": 14.0,
-      "non_partant": false,
-      "musique_raw": "0hAh2hAh1h(25)AhAh3h4h",
-      "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 1,
-      "nb_places_recentes": 4,
-      "derniere_position": 0,
-      "position_moyenne": 2.0,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
-      "sous_scores": {
-        "cote": 0.0599,
-        "gains": 0.4131,
-        "couple_je": 0.5,
-        "hippodrome": 0.5,
-        "pref_terrain": 0.4444,
-        "pref_distance": 0.4444,
-        "recuperation": 0.5
-      },
-      "score": 24.65,
-      "enrichi": true,
-      "rang_predit": 7
     },
     {
       "numero": 12,
@@ -829,7 +441,7 @@
       "vh": null,
       "gains_eur": 149380,
       "entraineur": "Jph .Dubois",
-      "cote_pmu": 26.0,
+      "cote_pmu": 62.0,
       "non_partant": false,
       "musique_raw": "Ah0hAh0p1p4h0p(25)Th0h",
       "nb_courses_recentes": 9,
@@ -837,48 +449,8 @@
       "nb_places_recentes": 5,
       "derniere_position": 0,
       "position_moyenne": 0.83,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0323,
+        "cote": 0.0137,
         "gains": 0.3202,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -886,188 +458,9 @@
         "pref_distance": 0.5556,
         "recuperation": 0.5
       },
-      "score": 24.62,
-      "enrichi": true,
-      "rang_predit": 8
-    },
-    {
-      "numero": 11,
-      "nom": "Parfum D'Une Reine",
-      "artifice": null,
-      "sexe": "FEMELLES",
-      "age": 6,
-      "poids": null,
-      "jockey": "J.Majorcryk",
-      "musique": "2h8h(25)5h8h4h4hTh8s1s",
-      "vh": null,
-      "gains_eur": 113095,
-      "entraineur": "H.Merienne (S)",
-      "cote_pmu": 6.6,
-      "non_partant": false,
-      "musique_raw": "2h8h(25)5h8h4h4hTh8s1s",
-      "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 1,
-      "nb_places_recentes": 2,
-      "derniere_position": 2,
-      "position_moyenne": 5.0,
-      "sous_scores": {
-        "cote": 0.1271,
-        "gains": 0.2424,
-        "couple_je": 0.5,
-        "hippodrome": 0.5,
-        "pref_terrain": 0.2222,
-        "pref_distance": 0.2222,
-        "recuperation": 0.5
-      },
-      "score": 24.27,
+      "score": 23.6,
       "enrichi": false,
-      "rang_predit": 9
-    },
-    {
-      "numero": 1,
-      "nom": "Grand Art",
-      "artifice": null,
-      "sexe": "HONGRES",
-      "age": 10,
-      "poids": null,
-      "jockey": "C.Lefebvre",
-      "musique": "5p3p1p4p4p(25)5h2h6p9p",
-      "vh": null,
-      "gains_eur": 181235,
-      "entraineur": "Jph .Dubois",
-      "cote_pmu": 11.0,
-      "non_partant": false,
-      "musique_raw": "5p3p1p4p4p(25)5h2h6p9p",
-      "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 1,
-      "nb_places_recentes": 3,
-      "derniere_position": 5,
-      "position_moyenne": 4.33,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
-      "sous_scores": {
-        "cote": 0.0763,
-        "gains": 0.3885,
-        "couple_je": 0.5,
-        "hippodrome": 0.5,
-        "pref_terrain": 0.3333,
-        "pref_distance": 0.3333,
-        "recuperation": 0.5
-      },
-      "score": 23.69,
-      "enrichi": true,
-      "rang_predit": 10
-    },
-    {
-      "numero": 2,
-      "nom": "Jost",
-      "artifice": null,
-      "sexe": "HONGRES",
-      "age": 7,
-      "poids": null,
-      "jockey": "L.Philipperon",
-      "musique": "5h4h5h(25)7s4s7h3s5h3s",
-      "vh": null,
-      "gains_eur": 354160,
-      "entraineur": "M.Seror (S)",
-      "cote_pmu": 14.0,
-      "non_partant": false,
-      "musique_raw": "5h4h5h(25)7s4s7h3s5h3s",
-      "nb_courses_recentes": 9,
-      "nb_victoires_recentes": 0,
-      "nb_places_recentes": 2,
-      "derniere_position": 5,
-      "position_moyenne": 4.78,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
-      "sous_scores": {
-        "cote": 0.0599,
-        "gains": 0.7592,
-        "couple_je": 0.5,
-        "hippodrome": 0.5,
-        "pref_terrain": 0.2222,
-        "pref_distance": 0.2222,
-        "recuperation": 0.5
-      },
-      "score": 22.13,
-      "enrichi": true,
-      "rang_predit": 11
+      "rang_predit": 7
     },
     {
       "numero": 9,
@@ -1081,7 +474,7 @@
       "vh": null,
       "gains_eur": 125260,
       "entraineur": "F.Bellemere",
-      "cote_pmu": 55.0,
+      "cote_pmu": 20.0,
       "non_partant": false,
       "musique_raw": "0h6h5h1h(25)Ah0h2h4hAh",
       "nb_courses_recentes": 9,
@@ -1089,48 +482,8 @@
       "nb_places_recentes": 4,
       "derniere_position": 0,
       "position_moyenne": 2.57,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0153,
+        "cote": 0.0424,
         "gains": 0.2685,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -1138,8 +491,140 @@
         "pref_distance": 0.4444,
         "recuperation": 0.5
       },
-      "score": 21.76,
-      "enrichi": true,
+      "score": 23.25,
+      "enrichi": false,
+      "rang_predit": 8
+    },
+    {
+      "numero": 1,
+      "nom": "Grand Art",
+      "artifice": null,
+      "sexe": "HONGRES",
+      "age": 10,
+      "poids": null,
+      "jockey": "C.Lefebvre",
+      "musique": "5p3p1p4p4p(25)5h2h6p9p",
+      "vh": null,
+      "gains_eur": 181235,
+      "entraineur": "Jph .Dubois",
+      "cote_pmu": 14.0,
+      "non_partant": false,
+      "musique_raw": "5p3p1p4p4p(25)5h2h6p9p",
+      "nb_courses_recentes": 9,
+      "nb_victoires_recentes": 1,
+      "nb_places_recentes": 3,
+      "derniere_position": 5,
+      "position_moyenne": 4.33,
+      "sous_scores": {
+        "cote": 0.0606,
+        "gains": 0.3885,
+        "couple_je": 0.5,
+        "hippodrome": 0.5,
+        "pref_terrain": 0.3333,
+        "pref_distance": 0.3333,
+        "recuperation": 0.5
+      },
+      "score": 22.83,
+      "enrichi": false,
+      "rang_predit": 9
+    },
+    {
+      "numero": 13,
+      "nom": "Dinozaure",
+      "artifice": null,
+      "sexe": "HONGRES",
+      "age": 9,
+      "poids": null,
+      "jockey": "Tho .Journiac",
+      "musique": "0hAh2hAh1h(25)AhAh3h4h",
+      "vh": null,
+      "gains_eur": 192730,
+      "entraineur": "M.Rolland (S)",
+      "cote_pmu": 33.0,
+      "non_partant": false,
+      "musique_raw": "0hAh2hAh1h(25)AhAh3h4h",
+      "nb_courses_recentes": 9,
+      "nb_victoires_recentes": 1,
+      "nb_places_recentes": 4,
+      "derniere_position": 0,
+      "position_moyenne": 2.0,
+      "sous_scores": {
+        "cote": 0.0257,
+        "gains": 0.4131,
+        "couple_je": 0.5,
+        "hippodrome": 0.5,
+        "pref_terrain": 0.4444,
+        "pref_distance": 0.4444,
+        "recuperation": 0.5
+      },
+      "score": 22.76,
+      "enrichi": false,
+      "rang_predit": 10
+    },
+    {
+      "numero": 11,
+      "nom": "Parfum D'Une Reine",
+      "artifice": null,
+      "sexe": "FEMELLES",
+      "age": 6,
+      "poids": null,
+      "jockey": "J.Majorcryk",
+      "musique": "2h8h(25)5h8h4h4hTh8s1s",
+      "vh": null,
+      "gains_eur": 113095,
+      "entraineur": "H.Merienne (S)",
+      "cote_pmu": 9.8,
+      "non_partant": false,
+      "musique_raw": "2h8h(25)5h8h4h4hTh8s1s",
+      "nb_courses_recentes": 9,
+      "nb_victoires_recentes": 1,
+      "nb_places_recentes": 2,
+      "derniere_position": 2,
+      "position_moyenne": 5.0,
+      "sous_scores": {
+        "cote": 0.0866,
+        "gains": 0.2424,
+        "couple_je": 0.5,
+        "hippodrome": 0.5,
+        "pref_terrain": 0.2222,
+        "pref_distance": 0.2222,
+        "recuperation": 0.5
+      },
+      "score": 22.04,
+      "enrichi": false,
+      "rang_predit": 11
+    },
+    {
+      "numero": 2,
+      "nom": "Jost",
+      "artifice": null,
+      "sexe": "HONGRES",
+      "age": 7,
+      "poids": null,
+      "jockey": "L.Philipperon",
+      "musique": "5h4h5h(25)7s4s7h3s5h3s",
+      "vh": null,
+      "gains_eur": 354160,
+      "entraineur": "M.Seror (S)",
+      "cote_pmu": 17.0,
+      "non_partant": false,
+      "musique_raw": "5h4h5h(25)7s4s7h3s5h3s",
+      "nb_courses_recentes": 9,
+      "nb_victoires_recentes": 0,
+      "nb_places_recentes": 2,
+      "derniere_position": 5,
+      "position_moyenne": 4.78,
+      "sous_scores": {
+        "cote": 0.0499,
+        "gains": 0.7592,
+        "couple_je": 0.5,
+        "hippodrome": 0.5,
+        "pref_terrain": 0.2222,
+        "pref_distance": 0.2222,
+        "recuperation": 0.5
+      },
+      "score": 21.58,
+      "enrichi": false,
       "rang_predit": 12
     },
     {
@@ -1154,7 +639,7 @@
       "vh": null,
       "gains_eur": 197210,
       "entraineur": "F.Bellemere",
-      "cote_pmu": 44.0,
+      "cote_pmu": 45.0,
       "non_partant": false,
       "musique_raw": "Ah3h(25)TsTs2s1sTs5h4h",
       "nb_courses_recentes": 9,
@@ -1163,7 +648,7 @@
       "derniere_position": 3,
       "position_moyenne": 3.0,
       "sous_scores": {
-        "cote": 0.0191,
+        "cote": 0.0188,
         "gains": 0.4227,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -1171,7 +656,7 @@
         "pref_distance": 0.3333,
         "recuperation": 0.5
       },
-      "score": 20.65,
+      "score": 20.64,
       "enrichi": false,
       "rang_predit": 13
     },
@@ -1187,7 +672,7 @@
       "vh": null,
       "gains_eur": 91805,
       "entraineur": "Mme G.Menato",
-      "cote_pmu": 64.0,
+      "cote_pmu": 58.0,
       "non_partant": false,
       "musique_raw": "7h9h7s0h5h8h1h1hAh5h",
       "nb_courses_recentes": 10,
@@ -1195,48 +680,8 @@
       "nb_places_recentes": 3,
       "derniere_position": 7,
       "position_moyenne": 4.78,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.0131,
+        "cote": 0.0146,
         "gains": 0.1968,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -1244,8 +689,8 @@
         "pref_distance": 0.3,
         "recuperation": 0.5
       },
-      "score": 19.11,
-      "enrichi": true,
+      "score": 19.19,
+      "enrichi": false,
       "rang_predit": 14
     },
     {
@@ -1260,7 +705,7 @@
       "vh": null,
       "gains_eur": 69320,
       "entraineur": "M.Seror (S)",
-      "cote_pmu": 40.0,
+      "cote_pmu": 34.0,
       "non_partant": false,
       "musique_raw": "As2s5s7hThThAh(25)4h2h",
       "nb_courses_recentes": 9,
@@ -1268,48 +713,8 @@
       "nb_places_recentes": 2,
       "derniere_position": 2,
       "position_moyenne": 4.0,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
-        "cote": 0.021,
+        "cote": 0.0249,
         "gains": 0.1486,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -1317,12 +722,12 @@
         "pref_distance": 0.2222,
         "recuperation": 0.5
       },
-      "score": 18.15,
-      "enrichi": true,
+      "score": 18.37,
+      "enrichi": false,
       "rang_predit": 15
     }
   ],
-  "nb_enrichis": 11,
+  "nb_enrichis": 0,
   "nb_partants": 15,
   "cotes_dispo": 15
 }
