@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "course": {
+    "reunion": 1,
+    "course": 4,
+    "hippodrome": "VINCENNES",
+    "libelle": "PRIX AGLAJA"
+  },
+  "arrivee": [
+    {
+      "rang": 1,
+      "numero": 3
+    },
+    {
+      "rang": 2,
+      "numero": 15
+    },
+    {
+      "rang": 3,
+      "numero": 1
+    },
+    {
+      "rang": 4,
+      "numero": 11
+    },
+    {
+      "rang": 5,
+      "numero": 6
+    },
+    {
+      "rang": 6,
+      "numero": 16
+    },
+    {
+      "rang": 7,
+      "numero": 13
+    },
+    {
+      "rang": 8,
+      "numero": 12
+    },
+    {
+      "rang": 9,
+      "numero": 4
+    },
+    {
+      "rang": 10,
+      "numero": 14
+    },
+    {
+      "rang": 11,
+      "numero": 10
+    },
+    {
+      "rang": 12,
+      "numero": 7
+    }
+  ],
+  "predictions": {
+    "top5": [
+      13,
+      3,
+      5,
+      16,
+      12,
+      14
+    ],
+    "date_prediction": "2026-12-04"
+  },
+  "metriques": {
+    "nb_top5_pred_dans_top3_reel": 1,
+    "nb_top5_pred_dans_top5_reel": 1,
+    "favori_predit": 13,
+    "favori_arrive_rang": 7
+  }
+}
