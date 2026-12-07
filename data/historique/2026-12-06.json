@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-06",
+  "course": {
+    "reunion": 1,
+    "course": 4,
+    "hippodrome": "VINCENNES",
+    "libelle": "FINALE DU GRAND NATIONAL DU TROT"
+  },
+  "arrivee": [
+    {
+      "rang": 1,
+      "numero": 4
+    },
+    {
+      "rang": 2,
+      "numero": 6
+    },
+    {
+      "rang": 3,
+      "numero": 2
+    },
+    {
+      "rang": 4,
+      "numero": 1
+    },
+    {
+      "rang": 5,
+      "numero": 7
+    },
+    {
+      "rang": 6,
+      "numero": 10
+    },
+    {
+      "rang": 7,
+      "numero": 5
+    },
+    {
+      "rang": 8,
+      "numero": 12
+    },
+    {
+      "rang": 9,
+      "numero": 14
+    },
+    {
+      "rang": 10,
+      "numero": 13
+    },
+    {
+      "rang": 11,
+      "numero": 15
+    }
+  ],
+  "predictions": {
+    "top5": [
+      5,
+      4,
+      10,
+      9,
+      3,
+      8
+    ],
+    "date_prediction": "2026-12-06"
+  },
+  "metriques": {
+    "nb_top5_pred_dans_top3_reel": 1,
+    "nb_top5_pred_dans_top5_reel": 1,
+    "favori_predit": 5,
+    "favori_arrive_rang": 7
+  }
+}
