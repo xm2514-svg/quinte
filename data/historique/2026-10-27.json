@@ -84,5 +84,105 @@
     "nb_top5_pred_dans_top5_reel": 0,
     "favori_predit": 2,
     "favori_arrive_rang": 11
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          10,
+          6,
+          9,
+          15,
+          3
+        ],
+        "pour_2_euros": 531935.81
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          10,
+          6,
+          9,
+          15,
+          3
+        ],
+        "pour_2_euros": 8620.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          10,
+          6,
+          9,
+          15
+        ],
+        "pour_2_euros": 66.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          10,
+          6,
+          9,
+          3
+        ],
+        "pour_2_euros": 66.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          10,
+          6,
+          15,
+          3
+        ],
+        "pour_2_euros": 66.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          10,
+          9,
+          15,
+          3
+        ],
+        "pour_2_euros": 66.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          6,
+          9,
+          15,
+          3
+        ],
+        "pour_2_euros": 66.0
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          10,
+          6,
+          9
+        ],
+        "pour_2_euros": 44.8
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 0,
+    "solde": -4.0,
+    "gains": []
   }
 }

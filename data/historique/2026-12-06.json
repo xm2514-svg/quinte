@@ -68,5 +68,117 @@
     "nb_top5_pred_dans_top5_reel": 1,
     "favori_predit": 5,
     "favori_arrive_rang": 7
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre + Tirelire",
+        "combinaison": [
+          4,
+          6,
+          2,
+          1,
+          7
+        ],
+        "pour_2_euros": 354716.81
+      },
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          4,
+          6,
+          2,
+          1,
+          7
+        ],
+        "pour_2_euros": 132494.59
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          4,
+          6,
+          2,
+          1,
+          7
+        ],
+        "pour_2_euros": 1820.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          6,
+          2,
+          1
+        ],
+        "pour_2_euros": 27.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          6,
+          2,
+          7
+        ],
+        "pour_2_euros": 27.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          6,
+          1,
+          7
+        ],
+        "pour_2_euros": 27.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          2,
+          1,
+          7
+        ],
+        "pour_2_euros": 27.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          6,
+          2,
+          1,
+          7
+        ],
+        "pour_2_euros": 27.8
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          4,
+          6,
+          2
+        ],
+        "pour_2_euros": 21.2
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 0,
+    "solde": -4.0,
+    "gains": []
   }
 }

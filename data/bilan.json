@@ -1,0 +1,58 @@
+{
+  "regles": {
+    "mise_jour": 4.0,
+    "coef_gain": 0.6667,
+    "formule": "champ reduit 6 chevaux, gain = rapport PMU 2 EUR x coef"
+  },
+  "periode": [
+    "2026-06-06",
+    "2026-12-14"
+  ],
+  "nb_jours": 190,
+  "nb_jours_gagnants": 58,
+  "mise_totale": 760.0,
+  "gain_total": 1230.6,
+  "solde": 470.6,
+  "roi_pct": 61.9,
+  "meilleur_jour": {
+    "date": "2026-08-27",
+    "gain": 709.05
+  },
+  "par_mois": {
+    "2026-06": {
+      "mise": 96.0,
+      "gain": 28.8,
+      "solde": -67.2
+    },
+    "2026-07": {
+      "mise": 120.0,
+      "gain": 75.6,
+      "solde": -44.4
+    },
+    "2026-08": {
+      "mise": 124.0,
+      "gain": 774.27,
+      "solde": 650.27
+    },
+    "2026-09": {
+      "mise": 120.0,
+      "gain": 85.37,
+      "solde": -34.63
+    },
+    "2026-10": {
+      "mise": 124.0,
+      "gain": 123.88,
+      "solde": -0.12
+    },
+    "2026-11": {
+      "mise": 120.0,
+      "gain": 122.01,
+      "solde": 2.01
+    },
+    "2026-12": {
+      "mise": 56.0,
+      "gain": 20.67,
+      "solde": -35.33
+    }
+  }
+}

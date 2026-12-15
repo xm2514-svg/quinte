@@ -69,5 +69,100 @@
     }
   ],
   "predictions": null,
-  "metriques": null
+  "metriques": null,
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          4,
+          13,
+          2,
+          5,
+          7
+        ],
+        "pour_2_euros": 8745.2
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          4,
+          13,
+          2,
+          5,
+          7
+        ],
+        "pour_2_euros": 127.2
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          13,
+          2,
+          5
+        ],
+        "pour_2_euros": 6.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          13,
+          2,
+          7
+        ],
+        "pour_2_euros": 6.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          13,
+          5,
+          7
+        ],
+        "pour_2_euros": 6.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          2,
+          5,
+          7
+        ],
+        "pour_2_euros": 6.8
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          13,
+          2,
+          5,
+          7
+        ],
+        "pour_2_euros": 6.8
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          4,
+          13,
+          2
+        ],
+        "pour_2_euros": 6.0
+      }
+    ]
+  },
+  "bilan": null
 }

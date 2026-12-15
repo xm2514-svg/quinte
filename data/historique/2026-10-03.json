@@ -96,5 +96,142 @@
     "nb_top5_pred_dans_top5_reel": 3,
     "favori_predit": 11,
     "favori_arrive_rang": 7
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          4,
+          5,
+          8,
+          17,
+          3
+        ],
+        "pour_2_euros": 109309.6
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          4,
+          5,
+          8,
+          17,
+          3
+        ],
+        "pour_2_euros": 1503.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          5,
+          8,
+          17
+        ],
+        "pour_2_euros": 13.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          5,
+          8,
+          3
+        ],
+        "pour_2_euros": 13.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          5,
+          17,
+          3
+        ],
+        "pour_2_euros": 13.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          8,
+          17,
+          3
+        ],
+        "pour_2_euros": 13.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          5,
+          8,
+          17,
+          3
+        ],
+        "pour_2_euros": 13.0
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          4,
+          5,
+          8
+        ],
+        "pour_2_euros": 7.4
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 14.79,
+    "solde": 10.79,
+    "gains": [
+      {
+        "combinaison": [
+          11,
+          5,
+          7,
+          8,
+          4
+        ],
+        "type": "Bonus 3",
+        "rapport_2_euros": 7.4,
+        "gain": 4.93
+      },
+      {
+        "combinaison": [
+          11,
+          5,
+          8,
+          9,
+          4
+        ],
+        "type": "Bonus 3",
+        "rapport_2_euros": 7.4,
+        "gain": 4.93
+      },
+      {
+        "combinaison": [
+          5,
+          7,
+          8,
+          9,
+          4
+        ],
+        "type": "Bonus 3",
+        "rapport_2_euros": 7.4,
+        "gain": 4.93
+      }
+    ]
   }
 }
