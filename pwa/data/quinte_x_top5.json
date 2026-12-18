@@ -49,7 +49,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.33,
       "sous_scores": {
-        "cote": 0.0703,
+        "cote": 0.0701,
         "gains": 0.3078,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -57,7 +57,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 28.46,
+      "score": 28.45,
       "enrichi": false,
       "rang_predit": 6
     },
@@ -73,7 +73,7 @@
       "vh": null,
       "gains_eur": 15264,
       "entraineur": "Y.Barberot (S)",
-      "cote_pmu": 9.9,
+      "cote_pmu": 10.0,
       "non_partant": false,
       "musique_raw": "6p2p1p",
       "nb_courses_recentes": 3,
@@ -82,7 +82,7 @@
       "derniere_position": 6,
       "position_moyenne": 3.0,
       "sous_scores": {
-        "cote": 0.0852,
+        "cote": 0.0841,
         "gains": 0.1722,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -90,7 +90,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 28.87,
+      "score": 28.81,
       "enrichi": false,
       "rang_predit": 5
     },
@@ -106,7 +106,7 @@
       "vh": null,
       "gains_eur": 88633,
       "entraineur": "J.Boisnard (S)",
-      "cote_pmu": 7.8,
+      "cote_pmu": 7.7,
       "non_partant": false,
       "musique_raw": "1p2p1p2p",
       "nb_courses_recentes": 4,
@@ -115,7 +115,7 @@
       "derniere_position": 1,
       "position_moyenne": 1.5,
       "sous_scores": {
-        "cote": 0.1081,
+        "cote": 0.1092,
         "gains": 1.0,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -123,7 +123,7 @@
         "pref_distance": 1.0,
         "recuperation": 0.5
       },
-      "score": 37.95,
+      "score": 38.01,
       "enrichi": false,
       "rang_predit": 2
     },
@@ -148,7 +148,7 @@
       "derniere_position": 1,
       "position_moyenne": 2.71,
       "sous_scores": {
-        "cote": 0.0703,
+        "cote": 0.0701,
         "gains": 0.394,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -156,7 +156,7 @@
         "pref_distance": 0.8571,
         "recuperation": 0.5
       },
-      "score": 31.76,
+      "score": 31.75,
       "enrichi": false,
       "rang_predit": 3
     },
@@ -181,7 +181,7 @@
       "derniere_position": 2,
       "position_moyenne": 2.8,
       "sous_scores": {
-        "cote": 0.2636,
+        "cote": 0.2628,
         "gains": 0.7362,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -189,7 +189,7 @@
         "pref_distance": 0.7,
         "recuperation": 0.5
       },
-      "score": 40.91,
+      "score": 40.86,
       "enrichi": false,
       "rang_predit": 1
     },
@@ -214,7 +214,7 @@
       "derniere_position": 3,
       "position_moyenne": 2.6,
       "sous_scores": {
-        "cote": 0.0496,
+        "cote": 0.0495,
         "gains": 0.6927,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -222,7 +222,7 @@
         "pref_distance": 0.7,
         "recuperation": 0.5
       },
-      "score": 29.01,
+      "score": 29.0,
       "enrichi": false,
       "rang_predit": 4
     }
@@ -249,7 +249,7 @@
       "derniere_position": 2,
       "position_moyenne": 2.8,
       "sous_scores": {
-        "cote": 0.2636,
+        "cote": 0.2628,
         "gains": 0.7362,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -257,7 +257,7 @@
         "pref_distance": 0.7,
         "recuperation": 0.5
       },
-      "score": 40.91,
+      "score": 40.86,
       "enrichi": false,
       "rang_predit": 1
     },
@@ -273,7 +273,7 @@
       "vh": null,
       "gains_eur": 88633,
       "entraineur": "J.Boisnard (S)",
-      "cote_pmu": 7.8,
+      "cote_pmu": 7.7,
       "non_partant": false,
       "musique_raw": "1p2p1p2p",
       "nb_courses_recentes": 4,
@@ -282,7 +282,7 @@
       "derniere_position": 1,
       "position_moyenne": 1.5,
       "sous_scores": {
-        "cote": 0.1081,
+        "cote": 0.1092,
         "gains": 1.0,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -290,7 +290,7 @@
         "pref_distance": 1.0,
         "recuperation": 0.5
       },
-      "score": 37.95,
+      "score": 38.01,
       "enrichi": false,
       "rang_predit": 2
     },
@@ -315,7 +315,7 @@
       "derniere_position": 1,
       "position_moyenne": 2.71,
       "sous_scores": {
-        "cote": 0.0703,
+        "cote": 0.0701,
         "gains": 0.394,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -323,7 +323,7 @@
         "pref_distance": 0.8571,
         "recuperation": 0.5
       },
-      "score": 31.76,
+      "score": 31.75,
       "enrichi": false,
       "rang_predit": 3
     },
@@ -348,7 +348,7 @@
       "derniere_position": 3,
       "position_moyenne": 2.6,
       "sous_scores": {
-        "cote": 0.0496,
+        "cote": 0.0495,
         "gains": 0.6927,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -356,7 +356,7 @@
         "pref_distance": 0.7,
         "recuperation": 0.5
       },
-      "score": 29.01,
+      "score": 29.0,
       "enrichi": false,
       "rang_predit": 4
     },
@@ -372,7 +372,7 @@
       "vh": null,
       "gains_eur": 15264,
       "entraineur": "Y.Barberot (S)",
-      "cote_pmu": 9.9,
+      "cote_pmu": 10.0,
       "non_partant": false,
       "musique_raw": "6p2p1p",
       "nb_courses_recentes": 3,
@@ -381,7 +381,7 @@
       "derniere_position": 6,
       "position_moyenne": 3.0,
       "sous_scores": {
-        "cote": 0.0852,
+        "cote": 0.0841,
         "gains": 0.1722,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -389,7 +389,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 28.87,
+      "score": 28.81,
       "enrichi": false,
       "rang_predit": 5
     },
@@ -414,7 +414,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.33,
       "sous_scores": {
-        "cote": 0.0703,
+        "cote": 0.0701,
         "gains": 0.3078,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -422,7 +422,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 28.46,
+      "score": 28.45,
       "enrichi": false,
       "rang_predit": 6
     },
@@ -480,7 +480,7 @@
       "derniere_position": 7,
       "position_moyenne": 2.67,
       "sous_scores": {
-        "cote": 0.0444,
+        "cote": 0.0443,
         "gains": 0.3427,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -488,7 +488,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 27.14,
+      "score": 27.13,
       "enrichi": false,
       "rang_predit": 8
     },
@@ -513,7 +513,7 @@
       "derniere_position": 4,
       "position_moyenne": 3.67,
       "sous_scores": {
-        "cote": 0.0767,
+        "cote": 0.0765,
         "gains": 0.2737,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -521,7 +521,7 @@
         "pref_distance": 0.5556,
         "recuperation": 0.5
       },
-      "score": 26.93,
+      "score": 26.92,
       "enrichi": false,
       "rang_predit": 9
     },
@@ -537,7 +537,7 @@
       "vh": null,
       "gains_eur": 27007,
       "entraineur": "P&J.Brandt (S)",
-      "cote_pmu": 9.7,
+      "cote_pmu": 9.6,
       "non_partant": false,
       "musique_raw": "0p3p2p6p4p7p1p4p",
       "nb_courses_recentes": 8,
@@ -546,7 +546,7 @@
       "derniere_position": 0,
       "position_moyenne": 3.38,
       "sous_scores": {
-        "cote": 0.087,
+        "cote": 0.0876,
         "gains": 0.3047,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -554,7 +554,7 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 26.7,
+      "score": 26.73,
       "enrichi": false,
       "rang_predit": 10
     },
@@ -579,7 +579,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.3,
       "sous_scores": {
-        "cote": 0.0383,
+        "cote": 0.0382,
         "gains": 0.6688,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -587,7 +587,7 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 25.12,
+      "score": 25.11,
       "enrichi": false,
       "rang_predit": 11
     },
@@ -612,7 +612,7 @@
       "derniere_position": 8,
       "position_moyenne": 3.78,
       "sous_scores": {
-        "cote": 0.0281,
+        "cote": 0.028,
         "gains": 0.2429,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -636,7 +636,7 @@
       "vh": null,
       "gains_eur": 33179,
       "entraineur": "K.Tavares (S)",
-      "cote_pmu": 33.0,
+      "cote_pmu": 32.0,
       "non_partant": false,
       "musique_raw": "0p6p5p3p1p7p1p8p(25)4p",
       "nb_courses_recentes": 9,
@@ -645,7 +645,7 @@
       "derniere_position": 0,
       "position_moyenne": 3.89,
       "sous_scores": {
-        "cote": 0.0256,
+        "cote": 0.0263,
         "gains": 0.3743,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -653,7 +653,7 @@
         "pref_distance": 0.4444,
         "recuperation": 0.5
       },
-      "score": 22.64,
+      "score": 22.68,
       "enrichi": false,
       "rang_predit": 13
     },
@@ -669,7 +669,7 @@
       "vh": null,
       "gains_eur": 32636,
       "entraineur": "F.Bresson (S)",
-      "cote_pmu": 39.0,
+      "cote_pmu": 38.0,
       "non_partant": false,
       "musique_raw": "6p7p5p6p6p6p1p3p4p",
       "nb_courses_recentes": 9,
@@ -678,7 +678,7 @@
       "derniere_position": 6,
       "position_moyenne": 4.89,
       "sous_scores": {
-        "cote": 0.0216,
+        "cote": 0.0221,
         "gains": 0.3682,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -686,7 +686,7 @@
         "pref_distance": 0.2222,
         "recuperation": 0.5
       },
-      "score": 18.85,
+      "score": 18.88,
       "enrichi": false,
       "rang_predit": 14
     }
