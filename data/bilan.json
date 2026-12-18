@@ -6,14 +6,14 @@
   },
   "periode": [
     "2026-06-06",
-    "2026-12-16"
+    "2026-12-17"
   ],
-  "nb_jours": 192,
-  "nb_jours_gagnants": 59,
-  "mise_totale": 768.0,
-  "gain_total": 1237.93,
-  "solde": 469.93,
-  "roi_pct": 61.2,
+  "nb_jours": 193,
+  "nb_jours_gagnants": 60,
+  "mise_totale": 772.0,
+  "gain_total": 1245.13,
+  "solde": 473.13,
+  "roi_pct": 61.3,
   "meilleur_jour": {
     "date": "2026-08-27",
     "gain": 709.05
@@ -50,9 +50,9 @@
       "solde": 2.01
     },
     "2026-12": {
-      "mise": 64.0,
-      "gain": 28.0,
-      "solde": -36.0
+      "mise": 68.0,
+      "gain": 35.2,
+      "solde": -32.8
     }
   }
 }
