@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-18",
+  "course": {
+    "reunion": 1,
+    "course": 8,
+    "hippodrome": "DEAUVILLE",
+    "libelle": "PRIX DE SAINTE-MERE-EGLISE"
+  },
+  "arrivee": [
+    {
+      "rang": 1,
+      "numero": 11
+    },
+    {
+      "rang": 2,
+      "numero": 3
+    },
+    {
+      "rang": 3,
+      "numero": 6
+    },
+    {
+      "rang": 4,
+      "numero": 7
+    },
+    {
+      "rang": 5,
+      "numero": 10
+    },
+    {
+      "rang": 6,
+      "numero": 2
+    },
+    {
+      "rang": 7,
+      "numero": 8
+    },
+    {
+      "rang": 8,
+      "numero": 1
+    },
+    {
+      "rang": 9,
+      "numero": 4
+    },
+    {
+      "rang": 10,
+      "numero": 9
+    },
+    {
+      "rang": 11,
+      "numero": 12
+    },
+    {
+      "rang": 12,
+      "numero": 16
+    },
+    {
+      "rang": 13,
+      "numero": 15
+    }
+  ],
+  "predictions": {
+    "top5": [
+      4,
+      8,
+      1,
+      6,
+      11,
+      3
+    ],
+    "date_prediction": "2026-12-18"
+  },
+  "metriques": {
+    "nb_top5_pred_dans_top3_reel": 3,
+    "nb_top5_pred_dans_top5_reel": 3,
+    "favori_predit": 4,
+    "favori_arrive_rang": 9
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          11,
+          3,
+          6,
+          7,
+          10
+        ],
+        "pour_2_euros": 40431.6
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          11,
+          3,
+          6,
+          7,
+          10
+        ],
+        "pour_2_euros": 629.4
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          11,
+          3,
+          6,
+          7
+        ],
+        "pour_2_euros": 9.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          11,
+          3,
+          6,
+          10
+        ],
+        "pour_2_euros": 9.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          11,
+          3,
+          7,
+          10
+        ],
+        "pour_2_euros": 9.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          11,
+          6,
+          7,
+          10
+        ],
+        "pour_2_euros": 9.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          3,
+          6,
+          7,
+          10
+        ],
+        "pour_2_euros": 9.0
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          11,
+          3,
+          6
+        ],
+        "pour_2_euros": 5.8
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 11.61,
+    "solde": 7.61,
+    "gains": [
+      {
+        "combinaison": [
+          4,
+          8,
+          6,
+          11,
+          3
+        ],
+        "type": "Bonus 3",
+        "rapport_2_euros": 5.8,
+        "gain": 3.87
+      },
+      {
+        "combinaison": [
+          4,
+          1,
+          6,
+          11,
+          3
+        ],
+        "type": "Bonus 3",
+        "rapport_2_euros": 5.8,
+        "gain": 3.87
+      },
+      {
+        "combinaison": [
+          8,
+          1,
+          6,
+          11,
+          3
+        ],
+        "type": "Bonus 3",
+        "rapport_2_euros": 5.8,
+        "gain": 3.87
+      }
+    ]
+  }
+}
