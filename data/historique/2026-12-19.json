@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-19",
+  "course": {
+    "reunion": 1,
+    "course": 4,
+    "hippodrome": "VINCENNES",
+    "libelle": "PRIX D'EVRECY"
+  },
+  "arrivee": [
+    {
+      "rang": 1,
+      "numero": 16
+    },
+    {
+      "rang": 2,
+      "numero": 9
+    },
+    {
+      "rang": 3,
+      "numero": 15
+    },
+    {
+      "rang": 4,
+      "numero": 8
+    },
+    {
+      "rang": 5,
+      "numero": 10
+    },
+    {
+      "rang": 6,
+      "numero": 14
+    },
+    {
+      "rang": 7,
+      "numero": 4
+    },
+    {
+      "rang": 8,
+      "numero": 3
+    },
+    {
+      "rang": 9,
+      "numero": 2
+    },
+    {
+      "rang": 10,
+      "numero": 1
+    },
+    {
+      "rang": 11,
+      "numero": 7
+    },
+    {
+      "rang": 12,
+      "numero": 12
+    },
+    {
+      "rang": 13,
+      "numero": 11
+    }
+  ],
+  "predictions": {
+    "top5": [
+      9,
+      16,
+      8,
+      14,
+      10,
+      12
+    ],
+    "date_prediction": "2026-12-19"
+  },
+  "metriques": {
+    "nb_top5_pred_dans_top3_reel": 2,
+    "nb_top5_pred_dans_top5_reel": 4,
+    "favori_predit": 9,
+    "favori_arrive_rang": 2
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          16,
+          9,
+          15,
+          8,
+          10
+        ],
+        "pour_2_euros": 803.4
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          16,
+          9,
+          15,
+          8,
+          10
+        ],
+        "pour_2_euros": 13.0
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          16,
+          9,
+          15,
+          8
+        ],
+        "pour_2_euros": 2.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          16,
+          9,
+          15,
+          10
+        ],
+        "pour_2_euros": 2.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          16,
+          9,
+          8,
+          10
+        ],
+        "pour_2_euros": 2.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          16,
+          15,
+          8,
+          10
+        ],
+        "pour_2_euros": 2.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          9,
+          15,
+          8,
+          10
+        ],
+        "pour_2_euros": 2.6
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          16,
+          9,
+          15
+        ],
+        "pour_2_euros": 2.4
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 3.46,
+    "solde": -0.54,
+    "gains": [
+      {
+        "combinaison": [
+          9,
+          16,
+          8,
+          14,
+          10
+        ],
+        "type": "Bonus 4sur5",
+        "rapport_2_euros": 2.6,
+        "gain": 1.73
+      },
+      {
+        "combinaison": [
+          9,
+          16,
+          8,
+          10,
+          12
+        ],
+        "type": "Bonus 4sur5",
+        "rapport_2_euros": 2.6,
+        "gain": 1.73
+      }
+    ]
+  }
+}
