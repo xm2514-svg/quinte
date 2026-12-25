@@ -5,7 +5,7 @@
     "course_num": "C5",
     "hippodrome": "Vincennes",
     "nom": "PRIX DU GARD",
-    "heure": "15h15",
+    "heure": "15h17",
     "type": "ATTELE",
     "categorie": "AUTOSTART",
     "nb_partants": 18,
@@ -38,7 +38,7 @@
       "vh": null,
       "gains_eur": 183680,
       "entraineur": "J.L. Bigeon",
-      "cote_pmu": 39.0,
+      "cote_pmu": 63.0,
       "non_partant": false,
       "musique_raw": "9a3a8a0a0m0a0a(25)4a0a",
       "nb_courses_recentes": 9,
@@ -47,7 +47,7 @@
       "derniere_position": 9,
       "position_moyenne": 2.67,
       "sous_scores": {
-        "cote": 0.0215,
+        "cote": 0.0134,
         "gains": 0.9147,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -55,7 +55,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 27.59,
+      "score": 27.15,
       "enrichi": false,
       "rang_predit": 6
     },
@@ -71,7 +71,7 @@
       "vh": null,
       "gains_eur": 195345,
       "entraineur": "Sté. Ent. Benoît Barassin",
-      "cote_pmu": 6.2,
+      "cote_pmu": 6.4,
       "non_partant": false,
       "musique_raw": "1a4a9a0a0a0a7a9a1a3a",
       "nb_courses_recentes": 10,
@@ -80,7 +80,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.4,
       "sous_scores": {
-        "cote": 0.1353,
+        "cote": 0.1315,
         "gains": 0.9728,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -88,7 +88,7 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 32.96,
+      "score": 32.75,
       "enrichi": false,
       "rang_predit": 2
     },
@@ -104,7 +104,7 @@
       "vh": null,
       "gains_eur": 171840,
       "entraineur": "M. Varin",
-      "cote_pmu": 8.6,
+      "cote_pmu": 8.5,
       "non_partant": false,
       "musique_raw": "1a1a2a4a2a2a5a5a4a4a",
       "nb_courses_recentes": 10,
@@ -113,7 +113,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.0,
       "sous_scores": {
-        "cote": 0.0976,
+        "cote": 0.099,
         "gains": 0.8557,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -121,7 +121,7 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 28.93,
+      "score": 29.01,
       "enrichi": false,
       "rang_predit": 5
     },
@@ -137,7 +137,7 @@
       "vh": null,
       "gains_eur": 142240,
       "entraineur": "P.L. Desaunette",
-      "cote_pmu": 24.0,
+      "cote_pmu": 32.0,
       "non_partant": false,
       "musique_raw": "2a0a7a3a2a2a0a2a1a1a",
       "nb_courses_recentes": 10,
@@ -146,7 +146,7 @@
       "derniere_position": 2,
       "position_moyenne": 2.0,
       "sous_scores": {
-        "cote": 0.035,
+        "cote": 0.0263,
         "gains": 0.7083,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -154,7 +154,7 @@
         "pref_distance": 0.9,
         "recuperation": 0.5
       },
-      "score": 31.45,
+      "score": 30.97,
       "enrichi": false,
       "rang_predit": 3
     },
@@ -170,7 +170,7 @@
       "vh": null,
       "gains_eur": 184775,
       "entraineur": "Y. Dreux",
-      "cote_pmu": 3.1,
+      "cote_pmu": 2.5,
       "non_partant": false,
       "musique_raw": "6aDa1a2a1a1a1a0aDa1a",
       "nb_courses_recentes": 10,
@@ -179,7 +179,7 @@
       "derniere_position": 6,
       "position_moyenne": 1.62,
       "sous_scores": {
-        "cote": 0.2707,
+        "cote": 0.3366,
         "gains": 0.9201,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -187,7 +187,7 @@
         "pref_distance": 0.7,
         "recuperation": 0.5
       },
-      "score": 41.85,
+      "score": 45.47,
       "enrichi": false,
       "rang_predit": 1
     },
@@ -203,7 +203,7 @@
       "vh": null,
       "gains_eur": 187610,
       "entraineur": "J.L. Dersoir",
-      "cote_pmu": 8.6,
+      "cote_pmu": 10.0,
       "non_partant": false,
       "musique_raw": "3a2a3a5a7a2a4a0a5a3a",
       "nb_courses_recentes": 10,
@@ -212,7 +212,7 @@
       "derniere_position": 3,
       "position_moyenne": 3.4,
       "sous_scores": {
-        "cote": 0.0976,
+        "cote": 0.0842,
         "gains": 0.9342,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -220,7 +220,7 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 30.77,
+      "score": 30.03,
       "enrichi": false,
       "rang_predit": 4
     }
@@ -238,7 +238,7 @@
       "vh": null,
       "gains_eur": 184775,
       "entraineur": "Y. Dreux",
-      "cote_pmu": 3.1,
+      "cote_pmu": 2.5,
       "non_partant": false,
       "musique_raw": "6aDa1a2a1a1a1a0aDa1a",
       "nb_courses_recentes": 10,
@@ -247,7 +247,7 @@
       "derniere_position": 6,
       "position_moyenne": 1.62,
       "sous_scores": {
-        "cote": 0.2707,
+        "cote": 0.3366,
         "gains": 0.9201,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -255,7 +255,7 @@
         "pref_distance": 0.7,
         "recuperation": 0.5
       },
-      "score": 41.85,
+      "score": 45.47,
       "enrichi": false,
       "rang_predit": 1
     },
@@ -271,7 +271,7 @@
       "vh": null,
       "gains_eur": 195345,
       "entraineur": "Sté. Ent. Benoît Barassin",
-      "cote_pmu": 6.2,
+      "cote_pmu": 6.4,
       "non_partant": false,
       "musique_raw": "1a4a9a0a0a0a7a9a1a3a",
       "nb_courses_recentes": 10,
@@ -280,7 +280,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.4,
       "sous_scores": {
-        "cote": 0.1353,
+        "cote": 0.1315,
         "gains": 0.9728,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -288,7 +288,7 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 32.96,
+      "score": 32.75,
       "enrichi": false,
       "rang_predit": 2
     },
@@ -304,7 +304,7 @@
       "vh": null,
       "gains_eur": 142240,
       "entraineur": "P.L. Desaunette",
-      "cote_pmu": 24.0,
+      "cote_pmu": 32.0,
       "non_partant": false,
       "musique_raw": "2a0a7a3a2a2a0a2a1a1a",
       "nb_courses_recentes": 10,
@@ -313,7 +313,7 @@
       "derniere_position": 2,
       "position_moyenne": 2.0,
       "sous_scores": {
-        "cote": 0.035,
+        "cote": 0.0263,
         "gains": 0.7083,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -321,7 +321,7 @@
         "pref_distance": 0.9,
         "recuperation": 0.5
       },
-      "score": 31.45,
+      "score": 30.97,
       "enrichi": false,
       "rang_predit": 3
     },
@@ -337,7 +337,7 @@
       "vh": null,
       "gains_eur": 187610,
       "entraineur": "J.L. Dersoir",
-      "cote_pmu": 8.6,
+      "cote_pmu": 10.0,
       "non_partant": false,
       "musique_raw": "3a2a3a5a7a2a4a0a5a3a",
       "nb_courses_recentes": 10,
@@ -346,7 +346,7 @@
       "derniere_position": 3,
       "position_moyenne": 3.4,
       "sous_scores": {
-        "cote": 0.0976,
+        "cote": 0.0842,
         "gains": 0.9342,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -354,7 +354,7 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 30.77,
+      "score": 30.03,
       "enrichi": false,
       "rang_predit": 4
     },
@@ -370,7 +370,7 @@
       "vh": null,
       "gains_eur": 171840,
       "entraineur": "M. Varin",
-      "cote_pmu": 8.6,
+      "cote_pmu": 8.5,
       "non_partant": false,
       "musique_raw": "1a1a2a4a2a2a5a5a4a4a",
       "nb_courses_recentes": 10,
@@ -379,7 +379,7 @@
       "derniere_position": 1,
       "position_moyenne": 3.0,
       "sous_scores": {
-        "cote": 0.0976,
+        "cote": 0.099,
         "gains": 0.8557,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -387,7 +387,7 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 28.93,
+      "score": 29.01,
       "enrichi": false,
       "rang_predit": 5
     },
@@ -403,7 +403,7 @@
       "vh": null,
       "gains_eur": 183680,
       "entraineur": "J.L. Bigeon",
-      "cote_pmu": 39.0,
+      "cote_pmu": 63.0,
       "non_partant": false,
       "musique_raw": "9a3a8a0a0m0a0a(25)4a0a",
       "nb_courses_recentes": 9,
@@ -412,7 +412,7 @@
       "derniere_position": 9,
       "position_moyenne": 2.67,
       "sous_scores": {
-        "cote": 0.0215,
+        "cote": 0.0134,
         "gains": 0.9147,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -420,7 +420,7 @@
         "pref_distance": 0.6667,
         "recuperation": 0.5
       },
-      "score": 27.59,
+      "score": 27.15,
       "enrichi": false,
       "rang_predit": 6
     },
@@ -436,7 +436,7 @@
       "vh": null,
       "gains_eur": 199365,
       "entraineur": "L. Verva",
-      "cote_pmu": 10.0,
+      "cote_pmu": 8.9,
       "non_partant": false,
       "musique_raw": "1a0a8a0a8aDa6a(25)5a4a",
       "nb_courses_recentes": 9,
@@ -445,7 +445,7 @@
       "derniere_position": 1,
       "position_moyenne": 4.0,
       "sous_scores": {
-        "cote": 0.0839,
+        "cote": 0.0946,
         "gains": 0.9928,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -453,7 +453,7 @@
         "pref_distance": 0.3333,
         "recuperation": 0.5
       },
-      "score": 25.93,
+      "score": 26.51,
       "enrichi": false,
       "rang_predit": 7
     },
@@ -469,7 +469,7 @@
       "vh": null,
       "gains_eur": 153460,
       "entraineur": "J.J. Baillon",
-      "cote_pmu": 71.0,
+      "cote_pmu": 116.0,
       "non_partant": false,
       "musique_raw": "0a4aDm0m3aDa3a3a6a2a",
       "nb_courses_recentes": 10,
@@ -478,7 +478,7 @@
       "derniere_position": 0,
       "position_moyenne": 2.62,
       "sous_scores": {
-        "cote": 0.0118,
+        "cote": 0.0073,
         "gains": 0.7642,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -486,7 +486,7 @@
         "pref_distance": 0.6,
         "recuperation": 0.5
       },
-      "score": 25.54,
+      "score": 25.29,
       "enrichi": false,
       "rang_predit": 8
     },
@@ -502,7 +502,7 @@
       "vh": null,
       "gains_eur": 194945,
       "entraineur": "J. Gosselin",
-      "cote_pmu": 22.0,
+      "cote_pmu": 21.0,
       "non_partant": false,
       "musique_raw": "6a0a7a6a1a5a3a3a8aDa",
       "nb_courses_recentes": 10,
@@ -511,7 +511,7 @@
       "derniere_position": 6,
       "position_moyenne": 4.33,
       "sous_scores": {
-        "cote": 0.0381,
+        "cote": 0.0401,
         "gains": 0.9708,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -519,7 +519,7 @@
         "pref_distance": 0.4,
         "recuperation": 0.5
       },
-      "score": 24.41,
+      "score": 24.52,
       "enrichi": false,
       "rang_predit": 9
     },
@@ -535,7 +535,7 @@
       "vh": null,
       "gains_eur": 200400,
       "entraineur": "Ph. Daugeard",
-      "cote_pmu": 13.0,
+      "cote_pmu": 14.0,
       "non_partant": false,
       "musique_raw": "1a4a0a7a4a0a9m4aDm7a",
       "nb_courses_recentes": 10,
@@ -544,7 +544,7 @@
       "derniere_position": 1,
       "position_moyenne": 4.0,
       "sous_scores": {
-        "cote": 0.0645,
+        "cote": 0.0601,
         "gains": 0.9979,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -552,7 +552,7 @@
         "pref_distance": 0.3,
         "recuperation": 0.5
       },
-      "score": 24.34,
+      "score": 24.1,
       "enrichi": false,
       "rang_predit": 10
     },
@@ -568,7 +568,7 @@
       "vh": null,
       "gains_eur": 187500,
       "entraineur": "G.M. Bernier",
-      "cote_pmu": 119.0,
+      "cote_pmu": 212.0,
       "non_partant": false,
       "musique_raw": "0aDaDa0a2a8a8a0a9a0a",
       "nb_courses_recentes": 10,
@@ -577,7 +577,7 @@
       "derniere_position": 0,
       "position_moyenne": 3.38,
       "sous_scores": {
-        "cote": 0.0071,
+        "cote": 0.004,
         "gains": 0.9337,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -585,42 +585,9 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 24.19,
+      "score": 24.02,
       "enrichi": false,
       "rang_predit": 11
-    },
-    {
-      "numero": 1,
-      "nom": "Hirius De Guez",
-      "artifice": null,
-      "sexe": "HONGRES",
-      "age": 9,
-      "poids": null,
-      "jockey": "F. Ouvrie",
-      "musique": "4a9a0a0a5a0m0m5a5a7a",
-      "vh": null,
-      "gains_eur": 200817,
-      "entraineur": "E. Beudard",
-      "cote_pmu": 28.0,
-      "non_partant": false,
-      "musique_raw": "4a9a0a0a5a0m0m5a5a7a",
-      "nb_courses_recentes": 10,
-      "nb_victoires_recentes": 0,
-      "nb_places_recentes": 4,
-      "derniere_position": 4,
-      "position_moyenne": 3.5,
-      "sous_scores": {
-        "cote": 0.03,
-        "gains": 1.0,
-        "couple_je": 0.5,
-        "hippodrome": 0.5,
-        "pref_terrain": 0.4,
-        "pref_distance": 0.4,
-        "recuperation": 0.5
-      },
-      "score": 24.05,
-      "enrichi": false,
-      "rang_predit": 12
     },
     {
       "numero": 12,
@@ -634,7 +601,7 @@
       "vh": null,
       "gains_eur": 158940,
       "entraineur": "W. Michiels",
-      "cote_pmu": 95.0,
+      "cote_pmu": 174.0,
       "non_partant": false,
       "musique_raw": "0a0a0a6a0a5a(25)4a7a(24)",
       "nb_courses_recentes": 8,
@@ -643,7 +610,7 @@
       "derniere_position": 0,
       "position_moyenne": 2.75,
       "sous_scores": {
-        "cote": 0.0088,
+        "cote": 0.0048,
         "gains": 0.7915,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -651,42 +618,42 @@
         "pref_distance": 0.5,
         "recuperation": 0.5
       },
-      "score": 23.86,
+      "score": 23.64,
       "enrichi": false,
-      "rang_predit": 13
+      "rang_predit": 12
     },
     {
-      "numero": 5,
-      "nom": "Horace D'Arthenay",
+      "numero": 1,
+      "nom": "Hirius De Guez",
       "artifice": null,
       "sexe": "HONGRES",
       "age": 9,
       "poids": null,
-      "jockey": "M. Mottier",
-      "musique": "5a0a2a4a4a0a5a4m8a5a",
+      "jockey": "F. Ouvrie",
+      "musique": "4a9a0a0a5a0m0m5a5a7a",
       "vh": null,
-      "gains_eur": 200260,
-      "entraineur": "F. Retaux",
-      "cote_pmu": 17.0,
+      "gains_eur": 200817,
+      "entraineur": "E. Beudard",
+      "cote_pmu": 41.0,
       "non_partant": false,
-      "musique_raw": "5a0a2a4a4a0a5a4m8a5a",
+      "musique_raw": "4a9a0a0a5a0m0m5a5a7a",
       "nb_courses_recentes": 10,
       "nb_victoires_recentes": 0,
-      "nb_places_recentes": 3,
-      "derniere_position": 5,
-      "position_moyenne": 3.7,
+      "nb_places_recentes": 4,
+      "derniere_position": 4,
+      "position_moyenne": 3.5,
       "sous_scores": {
-        "cote": 0.0494,
-        "gains": 0.9972,
+        "cote": 0.0205,
+        "gains": 1.0,
         "couple_je": 0.5,
         "hippodrome": 0.5,
-        "pref_terrain": 0.3,
-        "pref_distance": 0.3,
+        "pref_terrain": 0.4,
+        "pref_distance": 0.4,
         "recuperation": 0.5
       },
-      "score": 23.51,
+      "score": 23.53,
       "enrichi": false,
-      "rang_predit": 14
+      "rang_predit": 13
     },
     {
       "numero": 15,
@@ -700,7 +667,7 @@
       "vh": null,
       "gains_eur": 178015,
       "entraineur": "G.A. Pou Pou",
-      "cote_pmu": 56.0,
+      "cote_pmu": 43.0,
       "non_partant": false,
       "musique_raw": "0a3a0a9a0aDa8a5a4a6a",
       "nb_courses_recentes": 10,
@@ -709,7 +676,7 @@
       "derniere_position": 0,
       "position_moyenne": 3.89,
       "sous_scores": {
-        "cote": 0.015,
+        "cote": 0.0196,
         "gains": 0.8865,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -717,7 +684,40 @@
         "pref_distance": 0.4,
         "recuperation": 0.5
       },
-      "score": 22.88,
+      "score": 23.14,
+      "enrichi": false,
+      "rang_predit": 14
+    },
+    {
+      "numero": 5,
+      "nom": "Horace D'Arthenay",
+      "artifice": null,
+      "sexe": "HONGRES",
+      "age": 9,
+      "poids": null,
+      "jockey": "M. Mottier",
+      "musique": "5a0a2a4a4a0a5a4m8a5a",
+      "vh": null,
+      "gains_eur": 200260,
+      "entraineur": "F. Retaux",
+      "cote_pmu": 24.0,
+      "non_partant": false,
+      "musique_raw": "5a0a2a4a4a0a5a4m8a5a",
+      "nb_courses_recentes": 10,
+      "nb_victoires_recentes": 0,
+      "nb_places_recentes": 3,
+      "derniere_position": 5,
+      "position_moyenne": 3.7,
+      "sous_scores": {
+        "cote": 0.0351,
+        "gains": 0.9972,
+        "couple_je": 0.5,
+        "hippodrome": 0.5,
+        "pref_terrain": 0.3,
+        "pref_distance": 0.3,
+        "recuperation": 0.5
+      },
+      "score": 22.72,
       "enrichi": false,
       "rang_predit": 15
     },
@@ -733,7 +733,7 @@
       "vh": null,
       "gains_eur": 175895,
       "entraineur": "Y. Hallais",
-      "cote_pmu": 100.0,
+      "cote_pmu": 192.0,
       "non_partant": false,
       "musique_raw": "7a2a0a6a7aDa9a8a0a3a",
       "nb_courses_recentes": 10,
@@ -742,7 +742,7 @@
       "derniere_position": 7,
       "position_moyenne": 4.67,
       "sous_scores": {
-        "cote": 0.0084,
+        "cote": 0.0044,
         "gains": 0.8759,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -750,7 +750,7 @@
         "pref_distance": 0.4,
         "recuperation": 0.5
       },
-      "score": 22.49,
+      "score": 22.27,
       "enrichi": false,
       "rang_predit": 16
     },
@@ -766,7 +766,7 @@
       "vh": null,
       "gains_eur": 190595,
       "entraineur": "P.Y. Verva",
-      "cote_pmu": 33.0,
+      "cote_pmu": 45.0,
       "non_partant": false,
       "musique_raw": "8a7m2a7m3m9aDaDa5a0a",
       "nb_courses_recentes": 10,
@@ -775,7 +775,7 @@
       "derniere_position": 8,
       "position_moyenne": 5.12,
       "sous_scores": {
-        "cote": 0.0254,
+        "cote": 0.0187,
         "gains": 0.9491,
         "couple_je": 0.5,
         "hippodrome": 0.5,
@@ -783,7 +783,7 @@
         "pref_distance": 0.3,
         "recuperation": 0.5
       },
-      "score": 22.05,
+      "score": 21.68,
       "enrichi": false,
       "rang_predit": 17
     }
