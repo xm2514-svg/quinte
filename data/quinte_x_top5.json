@@ -548,46 +548,6 @@
       "nb_places_recentes": 2,
       "derniere_position": 1,
       "position_moyenne": 3.6,
-      "fiche_enrichie": {
-        "numero": null,
-        "nom": null,
-        "carte_identite": {
-          "jockey": null,
-          "entraineur": null,
-          "proprietaire": null,
-          "eleveur": null,
-          "sexe": null,
-          "robe": null,
-          "naissance": null,
-          "discipline": null,
-          "pere": null,
-          "mere": null
-        },
-        "course_actuelle": {
-          "hippodrome": null,
-          "nb_partants": null,
-          "allocation_eur": null,
-          "distance_m": null,
-          "vh": null
-        },
-        "cote_live_fiche": null,
-        "stats_couples": {
-          "avec_jockey": null,
-          "avec_entraineur": null,
-          "sur_hippodrome": null
-        },
-        "performances_globales": {
-          "gains_eur": null,
-          "musique": null,
-          "carriere": null
-        },
-        "dernieres_courses": [],
-        "derives": {
-          "preference_terrain": null,
-          "preference_distance": null,
-          "jours_depuis_derniere_course": null
-        }
-      },
       "sous_scores": {
         "cote": 0.0566,
         "gains": 0.2582,
@@ -598,7 +558,7 @@
         "recuperation": 0.5
       },
       "score": 23.29,
-      "enrichi": true,
+      "enrichi": false,
       "rang_predit": 10
     },
     {
@@ -866,7 +826,7 @@
       "rang_predit": 18
     }
   ],
-  "nb_enrichis": 1,
+  "nb_enrichis": 0,
   "nb_partants": 18,
   "cotes_dispo": 18
 }
