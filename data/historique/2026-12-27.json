@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-27",
+  "course": {
+    "reunion": 1,
+    "course": 4,
+    "hippodrome": "VINCENNES",
+    "libelle": "PRIX TENOR DE BAUNE-AMERIQUE RACES Q4"
+  },
+  "arrivee": [
+    {
+      "rang": 1,
+      "numero": 4
+    },
+    {
+      "rang": 2,
+      "numero": 18
+    },
+    {
+      "rang": 3,
+      "numero": 7
+    },
+    {
+      "rang": 4,
+      "numero": 8
+    },
+    {
+      "rang": 5,
+      "numero": 11
+    },
+    {
+      "rang": 6,
+      "numero": 14
+    },
+    {
+      "rang": 7,
+      "numero": 13
+    },
+    {
+      "rang": 8,
+      "numero": 6
+    },
+    {
+      "rang": 9,
+      "numero": 5
+    },
+    {
+      "rang": 10,
+      "numero": 2
+    },
+    {
+      "rang": 11,
+      "numero": 16
+    },
+    {
+      "rang": 12,
+      "numero": 12
+    },
+    {
+      "rang": 13,
+      "numero": 15
+    },
+    {
+      "rang": 14,
+      "numero": 1
+    },
+    {
+      "rang": 15,
+      "numero": 9
+    },
+    {
+      "rang": 16,
+      "numero": 3
+    }
+  ],
+  "predictions": {
+    "top5": [
+      14,
+      7,
+      15,
+      18,
+      17,
+      13
+    ],
+    "date_prediction": "2026-12-27"
+  },
+  "metriques": {
+    "nb_top5_pred_dans_top3_reel": 2,
+    "nb_top5_pred_dans_top5_reel": 2,
+    "favori_predit": 14,
+    "favori_arrive_rang": 6
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre + Tirelire",
+        "combinaison": [
+          4,
+          18,
+          7,
+          8,
+          11
+        ],
+        "pour_2_euros": 22150.2
+      },
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          4,
+          18,
+          7,
+          8,
+          11
+        ],
+        "pour_2_euros": 5998.8
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          4,
+          18,
+          7,
+          8,
+          11
+        ],
+        "pour_2_euros": 68.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          18,
+          7,
+          8
+        ],
+        "pour_2_euros": 4.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          18,
+          7,
+          11
+        ],
+        "pour_2_euros": 4.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          18,
+          8,
+          11
+        ],
+        "pour_2_euros": 4.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          7,
+          8,
+          11
+        ],
+        "pour_2_euros": 4.6
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          18,
+          7,
+          8,
+          11
+        ],
+        "pour_2_euros": 4.6
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          4,
+          18,
+          7
+        ],
+        "pour_2_euros": 4.0
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 0,
+    "solde": -4.0,
+    "gains": []
+  }
+}
