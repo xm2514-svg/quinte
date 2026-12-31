@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-30",
+  "course": {
+    "reunion": 1,
+    "course": 1,
+    "hippodrome": "DEAUVILLE",
+    "libelle": "PRIX DE GIVERNY"
+  },
+  "arrivee": [
+    {
+      "rang": 1,
+      "numero": 4
+    },
+    {
+      "rang": 2,
+      "numero": 7
+    },
+    {
+      "rang": 3,
+      "numero": 12
+    },
+    {
+      "rang": 4,
+      "numero": 14
+    },
+    {
+      "rang": 5,
+      "numero": 16
+    },
+    {
+      "rang": 6,
+      "numero": 8
+    },
+    {
+      "rang": 7,
+      "numero": 6
+    },
+    {
+      "rang": 8,
+      "numero": 2
+    },
+    {
+      "rang": 9,
+      "numero": 3
+    },
+    {
+      "rang": 10,
+      "numero": 13
+    },
+    {
+      "rang": 11,
+      "numero": 10
+    },
+    {
+      "rang": 12,
+      "numero": 15
+    },
+    {
+      "rang": 13,
+      "numero": 11
+    },
+    {
+      "rang": 14,
+      "numero": 9
+    },
+    {
+      "rang": 15,
+      "numero": 5
+    },
+    {
+      "rang": 16,
+      "numero": 1
+    }
+  ],
+  "predictions": {
+    "top5": [
+      3,
+      16,
+      11,
+      1,
+      12,
+      7
+    ],
+    "date_prediction": "2026-12-30"
+  },
+  "metriques": {
+    "nb_top5_pred_dans_top3_reel": 2,
+    "nb_top5_pred_dans_top5_reel": 3,
+    "favori_predit": 3,
+    "favori_arrive_rang": 9
+  },
+  "rapports": {
+    "rembourse": false,
+    "rapports": [
+      {
+        "type": "Ordre",
+        "libelle": "Ordre",
+        "combinaison": [
+          4,
+          7,
+          12,
+          14,
+          16
+        ],
+        "pour_2_euros": 7882.2
+      },
+      {
+        "type": "Désordre",
+        "libelle": "Désordre",
+        "combinaison": [
+          4,
+          7,
+          12,
+          14,
+          16
+        ],
+        "pour_2_euros": 115.2
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          7,
+          12,
+          14
+        ],
+        "pour_2_euros": 5.2
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          7,
+          12,
+          16
+        ],
+        "pour_2_euros": 5.2
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          7,
+          14,
+          16
+        ],
+        "pour_2_euros": 5.2
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          4,
+          12,
+          14,
+          16
+        ],
+        "pour_2_euros": 5.2
+      },
+      {
+        "type": "Bonus 4sur5",
+        "libelle": "Bonus 4sur5",
+        "combinaison": [
+          7,
+          12,
+          14,
+          16
+        ],
+        "pour_2_euros": 5.2
+      },
+      {
+        "type": "Bonus 3",
+        "libelle": "Bonus 3",
+        "combinaison": [
+          4,
+          7,
+          12
+        ],
+        "pour_2_euros": 4.4
+      }
+    ]
+  },
+  "bilan": {
+    "mise": 4.0,
+    "gain": 0,
+    "solde": -4.0,
+    "gains": []
+  }
+}
